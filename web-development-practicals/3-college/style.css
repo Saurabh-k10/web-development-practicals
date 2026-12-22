@@ -1,0 +1,9 @@
+body { margin: 0; font-family: Verdana, sans-serif; background: #eef4f8; text-align: center; }
+header { background: #123a5e; color: white; padding: 20px; }
+h1, h2 { font-family: Georgia, serif; }
+nav a { color: white; margin: 0 12px; padding: 6px 10px; text-decoration: none; border-radius: 4px; }
+nav a:hover { background: #ffc043; color: #123a5e; }
+main { padding: 30px 15px; }
+#courses { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.box { background: white; border: 2px solid #123a5e; border-radius: 8px; padding: 30px 20px; width: 200px; }
+footer { padding: 20px; border-top: 1px solid #123a5e; }
